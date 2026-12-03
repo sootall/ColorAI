@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { ProjectProvider } from './context/ProjectContext';
 import { Navbar } from './components/Navbar';
 import { Home } from './views/Home';
@@ -10,7 +10,7 @@ import { Projects } from './views/Projects';
 
 export const App: React.FC = () => {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ProjectProvider>
         <div className="min-h-screen bg-[#F8F7F4] text-[#1A1A18]">
           <Navbar />
@@ -24,7 +24,7 @@ export const App: React.FC = () => {
           </Routes>
         </div>
       </ProjectProvider>
-    </BrowserRouter>
+    </HashRouter>
   );
 };
 

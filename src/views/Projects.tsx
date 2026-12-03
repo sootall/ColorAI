@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import { useProjects } from '../context/ProjectContext';
 import { exportProjectBundle, importProjectBundle } from '../services/projectStorage';
+import { resolveAssetUrl } from '../utils/assetUrl';
 import type { ProjectRecord } from '../types';
 
 type QaCategory = '室內' | '商品' | '服飾' | '戶外';
@@ -237,7 +238,7 @@ export const Projects: React.FC = () => {
               <div className="relative h-40 overflow-hidden bg-[#F2F0EB]">
                 {proj.editedImageDataUrl || proj.originalImageDataUrl ? (
                   <img
-                    src={proj.editedImageDataUrl || proj.originalImageDataUrl}
+                    src={resolveAssetUrl(proj.editedImageDataUrl || proj.originalImageDataUrl)}
                     alt={proj.name}
                     className="h-full w-full object-cover"
                   />

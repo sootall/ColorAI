@@ -12,6 +12,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useProjects } from '../context/ProjectContext';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 export const Home: React.FC = () => {
   const navigate = useNavigate();
@@ -82,7 +83,7 @@ export const Home: React.FC = () => {
           <div className="rounded-2xl border border-[#E6E3DC] bg-[#F8F7F4] p-4">
             <div className="overflow-hidden rounded-xl border border-[#DDD9CE] bg-white">
               <img
-                src="/assets/quests/cafe_quest_base.jpg"
+                src={resolveAssetUrl('/assets/quests/cafe_quest_base.jpg')}
                 alt="咖啡店空間委託任務基準照"
                 className="aspect-video w-full object-cover"
               />

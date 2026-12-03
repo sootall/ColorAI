@@ -1,4 +1,5 @@
 import type { ColorSwatch, ImageEditAttemptLog } from '../types';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 export interface BackendHealthStatus {
   ok: boolean;
@@ -28,7 +29,8 @@ export async function checkBackendHealth(): Promise<BackendHealthStatus> {
  */
 export async function urlToDataUrl(url: string): Promise<string> {
   if (url.startsWith('data:image/')) return url;
-  const response = await fetch(url);
+  const resolved = resolveAssetUrl(url) || url;
+  const response = await fetch(resolved);
   if (!response.ok) throw new Error(`無法讀取範例影像：${url}`);
   const blob = await response.blob();
   return new Promise((resolve, reject) => {

@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import type { ColorSwatch, ImageEditAttemptLog } from '../types';
 import { getBestTextColorForBg } from '../utils/wcag';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 interface ImageCanvasProps {
   projectName: string;
@@ -204,7 +205,7 @@ export const ImageCanvas: React.FC<ImageCanvasProps> = ({
             >
               {/* Base layer: Original image */}
               <img
-                src={originalImage}
+                src={resolveAssetUrl(originalImage)}
                 alt="原始照片"
                 draggable={false}
                 className="h-full w-full object-cover"
@@ -218,7 +219,7 @@ export const ImageCanvas: React.FC<ImageCanvasProps> = ({
                     style={{ clipPath: `inset(0 ${100 - curtainPos}% 0 0)` }}
                   >
                     <img
-                      src={editedImage}
+                      src={resolveAssetUrl(editedImage)}
                       alt="全自動語意改色成果"
                       draggable={false}
                       className="h-full w-full object-cover"

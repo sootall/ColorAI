@@ -11,6 +11,7 @@ import {
   Target,
 } from 'lucide-react';
 import { useProjects } from '../context/ProjectContext';
+import { resolveAssetUrl } from '../utils/assetUrl';
 import type { QuestDefinition } from '../types';
 
 export const Quest: React.FC = () => {
@@ -78,7 +79,7 @@ export const Quest: React.FC = () => {
           >
             <div className="relative aspect-video overflow-hidden bg-[#1A1A18]">
               <img
-                src={quest.baseImageUrl}
+                src={resolveAssetUrl(quest.baseImageUrl)}
                 alt={quest.title}
                 className="h-full w-full object-cover transition-transform duration-500 hover:scale-103"
               />
