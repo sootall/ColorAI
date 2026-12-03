@@ -1,0 +1,134 @@
+[
+  {
+    "id": "preset_natural_wood",
+    "name": "自然原木森息",
+    "mood": "靜謐、自然、採光柔和",
+    "summary": "以低飽和鼠尾草綠為空間主軸，揉合暖燕麥米與手沖深焙棕，營造無壓迫感的自然休憩場域。",
+    "swatches": [
+      {
+        "id": "sw_nat_1",
+        "name": "鼠尾草霧綠",
+        "hex": "#8FA38B",
+        "role": "PRIMARY",
+        "targetBlock": "壁面空間",
+        "reason": "呼應室內植栽綠意，降低視覺刺激並傳遞自然放鬆氛圍",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_nat_2",
+        "name": "暖燕麥亞麻",
+        "hex": "#EFEAE0",
+        "role": "SECONDARY",
+        "targetBlock": "採光留白與菜單底色",
+        "reason": "承接自然窗光並放大空間明亮感，提供溫和的視覺呼吸區",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_nat_3",
+        "name": "原木胡桃",
+        "hex": "#9C7654",
+        "role": "SECONDARY",
+        "targetBlock": "木質吧台與桌椅",
+        "reason": "強化手沖咖啡空間的溫潤質地，平衡綠調的冷靜感",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_nat_4",
+        "name": "深焙炭褐",
+        "hex": "#2E2621",
+        "role": "ACCENT",
+        "targetBlock": "菜單文字與器皿焦點",
+        "reason": "與暖燕麥底色形成高對比度，確保文字清晰易讀並收束畫面重心",
+        "status": "PENDING_CONFIRMATION"
+      }
+    ]
+  },
+  {
+    "id": "preset_business_pro",
+    "name": "商務極簡礦藍",
+    "mood": "專業、純淨、具信賴感",
+    "summary": "以霧面石板藍搭配雲白紙感基底，透過深墨灰建立嚴謹層次，適合專題簡報與科技/保養品牌提案。",
+    "swatches": [
+      {
+        "id": "sw_pro_1",
+        "name": "靜謐礦石藍",
+        "hex": "#4B6B7C",
+        "role": "PRIMARY",
+        "targetBlock": "核心主體與視覺焦點",
+        "reason": "傳遞理性、穩定與可信賴的專業氣質，同時避免純藍過於生硬",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_pro_2",
+        "name": "晨霧凝白",
+        "hex": "#F3F5F7",
+        "role": "SECONDARY",
+        "targetBlock": "背景與陳列台面",
+        "reason": "維持高潔淨度與資訊留白，突顯產品主體與排版秩序",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_pro_3",
+        "name": "暖砂灰褐",
+        "hex": "#C7BEB2",
+        "role": "SECONDARY",
+        "targetBlock": "輔助材質與邊框",
+        "reason": "注入一絲溫和中性色，中和冷色系的距離感",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_pro_4",
+        "name": "深海墨藍",
+        "hex": "#1B2A33",
+        "role": "ACCENT",
+        "targetBlock": "標籤字體與行動按鈕",
+        "reason": "建立明確的閱讀錨點，於淺底達成極佳 WCAG 可讀性",
+        "status": "PENDING_CONFIRMATION"
+      }
+    ]
+  },
+  {
+    "id": "preset_vibrant_social",
+    "name": "活力暖陶社群",
+    "mood": "親切、創意、吸睛記憶點",
+    "summary": "結合溫潤陶土橘與奶油米白，點綴青苔深綠作為視覺對比，適合社群圖卡、校園活動海報與品牌亮點。",
+    "swatches": [
+      {
+        "id": "sw_soc_1",
+        "name": "日光陶土橘",
+        "hex": "#C96E4B",
+        "role": "PRIMARY",
+        "targetBlock": "視覺主題區塊",
+        "reason": "以自然礦物暖橘吸引目光，散發友善熱情且不刺眼的社群魅力",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_soc_2",
+        "name": "奶油米紙",
+        "hex": "#F8F3EA",
+        "role": "SECONDARY",
+        "targetBlock": "主畫面背景底色",
+        "reason": "柔和承載鮮明主色，保留海報與圖卡的舒適閱讀感",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_soc_3",
+        "name": "溫潤琥珀黃",
+        "hex": "#E0A458",
+        "role": "SECONDARY",
+        "targetBlock": "次要標記與裝飾色塊",
+        "reason": "延伸暖色層次，增添活潑互動節奏感",
+        "status": "PENDING_CONFIRMATION"
+      },
+      {
+        "id": "sw_soc_4",
+        "name": "深松影綠",
+        "hex": "#26463D",
+        "role": "ACCENT",
+        "targetBlock": "標題文字與重點標籤",
+        "reason": "以互補深綠穩定暖色畫面，確保標題文字高對比與專業度",
+        "status": "PENDING_CONFIRMATION"
+      }
+    ]
+  }
+]

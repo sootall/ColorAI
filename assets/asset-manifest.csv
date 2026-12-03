@@ -1,0 +1,7 @@
+asset_id,filename,category,license,source,usage_status,notes
+Q01,assets/quests/cafe_quest_base.jpg,quest_interior,CC0 / Generated Original,COLORVERSE 2.0 Original Asset,ACTIVE,職人靜謐咖啡館委託任務基準圖
+Q02,assets/quests/skincare_quest_base.jpg,quest_product,CC0 / Generated Original,COLORVERSE 2.0 Original Asset,ACTIVE,極簡植萃保養品委託任務基準圖
+T01-T05,assets/test-images/interior_01..05.jpg,test_interior,CC0 / Unsplash,F02 驗收測試集,PLACEHOLDER,室內空間 5 張改色驗收樣本
+T06-T10,assets/test-images/product_01..05.jpg,test_product,CC0 / Unsplash,F02 驗收測試集,PLACEHOLDER,商品攝影 5 張改色驗收樣本
+T11-T15,assets/test-images/apparel_01..05.jpg,test_apparel,CC0 / Unsplash,F02 驗收測試集,PLACEHOLDER,服飾穿搭 5 張改色驗收樣本
+T16-T20,assets/test-images/outdoor_01..05.jpg,test_outdoor,CC0 / Unsplash,F02 驗收測試集,PLACEHOLDER,戶外場景 5 張改色驗收樣本

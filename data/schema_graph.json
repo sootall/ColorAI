@@ -1,0 +1,37 @@
+{
+  "projectId": "proj_cafe_quest_001",
+  "mode": "QUEST",
+  "theme": {
+    "name": "咖啡店空間改造",
+    "clientGoal": "安靜、自然、採光柔和"
+  },
+  "nodes": [
+    { "id": "node_theme_root", "type": "THEME", "label": "咖啡店空間改造" },
+    { "id": "node_blk_wall", "type": "BLOCK", "label": "壁面空間" },
+    { "id": "node_clr_sage", "type": "COLOR", "hex": "#8FA38B", "role": "PRIMARY", "sampledHex": "#8C9F88", "label": "鼠尾草霧綠" },
+    { "id": "node_rsn_nat", "type": "REASON", "content": "呼應植物綠意營造放鬆感", "status": "CONFIRMED", "label": "呼應植物綠意營造放鬆感" },
+    { "id": "node_evd_msg3", "type": "EVIDENCE", "messageId": "msg_003", "quote": "牆面希望更接近自然植物的鼠尾草綠", "label": "對話 #3 依據" },
+    { "id": "node_blk_wood", "type": "BLOCK", "label": "木質吧台與桌椅" },
+    { "id": "node_clr_walnut", "type": "COLOR", "hex": "#9C7654", "role": "SECONDARY", "sampledHex": "#9A7552", "label": "原木胡桃" },
+    { "id": "node_rsn_warm", "type": "REASON", "content": "以溫潤木質平衡綠調冷靜感", "status": "CONFIRMED", "label": "以溫潤木質平衡綠調冷靜感" },
+    { "id": "node_evd_msg4", "type": "EVIDENCE", "messageId": "msg_004", "quote": "保留溫潤原木質感搭配柔和窗光", "label": "對話 #4 依據" },
+    { "id": "node_blk_text", "type": "BLOCK", "label": "菜單文字與器皿焦點" },
+    { "id": "node_clr_roast", "type": "COLOR", "hex": "#2E2621", "role": "ACCENT", "sampledHex": "#2F2722", "label": "深焙炭褐" },
+    { "id": "node_rsn_contrast", "type": "REASON", "content": "確保菜單與暖米白背景達成高可讀性對比", "status": "CONFIRMED", "label": "確保菜單高可讀性對比" },
+    { "id": "node_evd_msg5", "type": "EVIDENCE", "messageId": "msg_005", "quote": "菜單字體要清楚好讀，用深焙咖啡色點綴", "label": "對話 #5 依據" }
+  ],
+  "edges": [
+    { "source": "node_theme_root", "target": "node_blk_wall", "relation": "HAS_BLOCK" },
+    { "source": "node_theme_root", "target": "node_blk_wood", "relation": "HAS_BLOCK" },
+    { "source": "node_theme_root", "target": "node_blk_text", "relation": "HAS_BLOCK" },
+    { "source": "node_blk_wall", "target": "node_clr_sage", "relation": "APPLIES_COLOR" },
+    { "source": "node_clr_sage", "target": "node_rsn_nat", "relation": "EXPRESSES_IDEA" },
+    { "source": "node_rsn_nat", "target": "node_evd_msg3", "relation": "BASED_ON_DIALOGUE" },
+    { "source": "node_blk_wood", "target": "node_clr_walnut", "relation": "APPLIES_COLOR" },
+    { "source": "node_clr_walnut", "target": "node_rsn_warm", "relation": "EXPRESSES_IDEA" },
+    { "source": "node_rsn_warm", "target": "node_evd_msg4", "relation": "BASED_ON_DIALOGUE" },
+    { "source": "node_blk_text", "target": "node_clr_roast", "relation": "APPLIES_COLOR" },
+    { "source": "node_clr_roast", "target": "node_rsn_contrast", "relation": "EXPRESSES_IDEA" },
+    { "source": "node_rsn_contrast", "target": "node_evd_msg5", "relation": "BASED_ON_DIALOGUE" }
+  ]
+}
