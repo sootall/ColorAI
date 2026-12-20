@@ -1,0 +1,16 @@
+export const featuredIds=[1,301,801,101,401,601];
+export const featured={
+1:{name:'草莓奶泡',en:'STRAWBERRY PUFF',colors:['#F0A2C6','#F9E6D6','#D95188'],theme:'奶泡',personality:'外表軟綿綿，對新點子卻十分執著',story:'把清晨第一杯草莓奶泡頂在頭上，喜歡替朋友的草稿加上一個溫暖的句點。',habitat:'奶油丘上的早餐印刷室',feeling:'粉紅主體與奶油留白帶來柔和感，莓紅只用於小面積重點。',body:0},
+301:{name:'午夜藍莓',en:'MIDNIGHT BERRY',colors:['#35345D','#8077B9','#D8C4E8'],theme:'夜行幽靈',personality:'安靜觀察，總能找到別人漏看的小細節',story:'在深夜替散落的星光編排位置，頭頂的藍莓是牠保存靈感的祕密倉庫。',habitat:'藍莓月台的夜間排版室',feeling:'深藍紫建立夜間氣氛，淺紫五官保留清楚層次。',body:1},
+801:{name:'檸檬泡泡',en:'LEMON POP',colors:['#F0DF52','#F9F2A4','#A0C88C'],theme:'泡泡',personality:'喜歡提問，常把難題變成輕鬆的小遊戲',story:'身邊的兩顆泡泡，一顆裝著陽光，一顆裝著剛發芽的想法。',habitat:'初夏氣泡花園',feeling:'檸檬黃與嫩綠呼應晴朗植物感，淡黃用於輕盈的小泡泡。',body:2},
+101:{name:'抹茶糰子',en:'MATCHA MOCHI',colors:['#77986B','#C3D5A0','#F1E7C8'],theme:'嫩芽',personality:'慢慢想、慢慢走，擅長把事情照顧得剛剛好',story:'頭上的兩片葉子會記下風的方向，牠把每天的綠色整理成一頁小小的自然筆記。',habitat:'苔綠茶田的樹蔭書桌',feeling:'低彩度葉綠、嫩芽綠與米色形成安定的植物層次。',body:3},
+401:{name:'焦糖小熊',en:'CARAMEL BEAR',colors:['#E2B47C','#A36A40','#F5E8CE'],theme:'小熊',personality:'可靠又愛收集，把每張舊票根都當成寶物',story:'常在二手唱片行找到配色靈感，焦糖耳朵會隨喜歡的節拍輕輕搖動。',habitat:'琥珀街角的唱片店',feeling:'暖棕耳朵、焦糖主體與奶油口鼻，以明度差表現復古暖意。',body:4},
+601:{name:'霓虹怪客',en:'NEON FREAK',colors:['#E247AA','#C0F54B','#292333'],theme:'尖角怪',personality:'跳躍、直率，總是先試一次再說',story:'從夜市海報裡跳出來的尖角生物，戴著酸綠皇冠，專門替單調畫面找一個焦點。',habitat:'亮粉巷的地下海報牆',feeling:'亮粉與酸綠形成強烈對比，深紫黑讓高彩度有清楚邊界。',body:5}
+};
+export const shapeNames=['奶泡','夜行幽靈','泡泡','嫩芽','小熊','尖角怪','蘑菇','仙人掌','葉舟','花苞','水母','小魚','貝殼','章魚','行星','彗星','火箭','機器人','長耳','雨雲','糖果','水滴','小山','信封','畫筆','鉛筆','杯子','唱片','電話','蠟燭','蝴蝶','蝸牛','水晶','魔法帽','積木','小鳥','小鯨','蝙蝠','太陽','墨瓶'];
+const pools=[[0,20,26,4,18,2,9,31,19,35],[3,6,7,8,9,31,30,35,22,4],[10,11,12,13,21,36,8,2,19,0],[1,14,15,16,17,32,37,38,2,5],[4,27,28,26,29,23,18,35,34,0],[3,18,19,23,26,30,35,8,12,2],[5,27,17,24,25,20,38,34,37,16],[17,16,34,14,25,28,32,5,15,39],[2,19,38,21,22,3,8,9,35,36],[0,1,18,19,21,4,2,5,29,30],[34,5,27,32,38,23,24,25,39,14],[33,32,37,29,6,1,14,9,31,13],[34,21,22,2,23,39,27,26,8,0],[13,5,30,10,17,18,37,15,6,12],[24,25,39,23,34,27,16,17,28,32],[0,5,1,14,5,22,17,34,1,14]];
+export function profileFor(seed){const i=Math.max(0,Math.min(1499,seed-1)),family=i<1490?Math.floor(i/100):15,k=i%100,variant=Math.floor(k/10),body=featured[seed]?.body??pools[family][k%10];return {family,k,variant,body,theme:shapeNames[body],pose:(k*7+family*3)%15,tilt:[-4,2,0,4,-2][variant%5],scaleX:.94+(variant%4)*.035,scaleY:.94+Math.floor(variant/4)*.04};}
+export function recipeFor(seed){const p=profileFor(seed),i=Math.max(0,seed-1);return {body:p.body,eyes:(i*7+p.family*3)%20,mouth:(i*11+p.family)%15,limbs:p.pose,hat:(i*13+p.family)%30,accessory:(i*17+p.family*3)%40,pattern:(i*7+p.family)%25};}
+export const roleNames=['觀察員','收集者','旅人','調色師','記錄員','修補師','信使','編輯','演奏家','守望者'];
+export const roleEnglish=['Observer','Collector','Wanderer','Mixer','Archivist','Mender','Courier','Editor','Performer','Keeper'];
+export const shapeEnglish=['Puff','Ghost','Bubble','Sprout','Bear','Spark','Mushroom','Cactus','Leaf','Bloom','Jellyfish','Fish','Shell','Octopus','Planet','Comet','Rocket','Robot','Bunny','Cloud','Candy','Droplet','Mountain','Letter','Brush','Pencil','Cup','Record','Phone','Candle','Moth','Snail','Crystal','Wizard','Block','Bird','Whale','Bat','Sun','Ink'];
