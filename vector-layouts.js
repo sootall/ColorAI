@@ -1,10 +1,10 @@
 // 版型積木 → Fabric 物件，以及「新增工作區域／投影片／區塊」時的版型選擇視窗。
 // 版型內容（vector-blocks.js）都帶配色角色，一鍵套用色票時會跟著換色。
 
-import {sectionElements, slideElements, SECTION_BLOCKS, SLIDE_LAYOUTS} from './vector-blocks.js';
-import {TEMPLATES, toPx, formatLength, UNIT_NAMES, normalizeLink} from './vector-core.js';
-import {FONTS} from './vector-text.js';
-import {fixTextContrast, leaves} from './vector-panels.js';
+import {sectionElements, slideElements, SECTION_BLOCKS, SLIDE_LAYOUTS} from './vector-blocks.js?v=7931bd99c2';
+import {TEMPLATES, toPx, formatLength, UNIT_NAMES, normalizeLink} from './vector-core.js?v=7931bd99c2';
+import {FONTS} from './vector-text.js?v=7931bd99c2';
+import {fixTextContrast, leaves} from './vector-panels.js?v=7931bd99c2';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 

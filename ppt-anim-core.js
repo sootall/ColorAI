@@ -2,7 +2,7 @@
 // PptxGenJS 不支援動畫，所以匯出 PPTX 後再把這段 XML 寫進每張投影片。
 // 效果對應 PowerPoint 內建效果（淡出、飛入、縮放、旋轉、脈衝、搖擺），在 PowerPoint 的「動畫窗格」可以繼續編輯。
 
-import {effectOf} from './vector-core.js';
+import {effectOf} from './vector-core.js?v=7931bd99c2';
 
 const r = n => Math.round(n * 100000) / 100000;
 

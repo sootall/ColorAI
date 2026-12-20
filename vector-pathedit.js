@@ -2,8 +2,8 @@
 // 錨點與把手是自己畫在畫布疊加層上並自行判斷點擊，不使用 Fabric 的控制點。
 
 import {pathToNodes, nodesToPath, cloneNodes, nearestOnPath, insertNode, deleteNode, toggleSmooth, cutAt, erasePath,
-  rectToPath, ellipseToPath, polyToPath, smoothHandles} from './vector-geom.js';
-import {layoutArtboards} from './vector-core.js';
+  rectToPath, ellipseToPath, polyToPath, smoothHandles} from './vector-geom.js?v=7931bd99c2';
+import {layoutArtboards} from './vector-core.js?v=7931bd99c2';
 
 export const PATH_TOOLS = new Set(['direct', 'pen', 'addAnchor', 'deleteAnchor', 'convert']);
 const HIT = 7; // 螢幕 px

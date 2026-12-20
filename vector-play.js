@@ -4,7 +4,7 @@
 // ・設定網址的連結一律在瀏覽器新分頁開啟。
 // ・Esc 或再按一次「播放」結束。
 
-import {buildPlayHTML} from './vector-export.js';
+import {buildPlayHTML} from './vector-export.js?v=7931bd99c2';
 
 let state = null; // {ed, overlay, url, onKey}
 

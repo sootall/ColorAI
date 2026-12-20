@@ -1,7 +1,7 @@
 // 2D 向量排版的純函式（不依賴 Fabric／DOM），供 vector*.js 與 node:test 使用。
 // 內部座標：畫布以 96dpi 的 px 為單位（1in = 96px），文件單位只影響顯示與匯出尺寸。
 
-import {buildDieline} from './package-core.js';
+import {buildDieline} from './package-core.js?v=7931bd99c2';
 
 export const PX_PER_INCH = 96;
 export const STORE_KEY = 'colorverse-vector-v2';

@@ -2,9 +2,9 @@
 // 素材只保存物件本身與色票，插入時依目標類型清掉用不到的屬性（例如印刷品不需要動畫與連結），
 // 不影響新文件的尺寸、出血或匯出設定。
 
-import {KIT_FORMAT, kitFile, readKitFile, adaptKitObject, normalizeKitItem, uid, typeName} from './vector-core.js';
-import {esc, boxOf} from './vector-panels.js';
-import {download, renderArtboard} from './vector-export.js';
+import {KIT_FORMAT, kitFile, readKitFile, adaptKitObject, normalizeKitItem, uid, typeName} from './vector-core.js?v=7931bd99c2';
+import {esc, boxOf} from './vector-panels.js?v=7931bd99c2';
+import {download, renderArtboard} from './vector-export.js?v=7931bd99c2';
 
 const KIT_KEY = 'colorverse-vector-kit-v1';
 const MAX_BYTES = 3_500_000;

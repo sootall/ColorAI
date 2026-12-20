@@ -1,6 +1,6 @@
 // 2D 編輯器的檢視：貼上板與工作區域繪製、出血／摺線疊加、尺規、縮放與平移。
 
-import {toPx, fromPx, rulerStep, formatLength, UNIT_NAMES} from './vector-core.js';
+import {toPx, fromPx, rulerStep, formatLength, UNIT_NAMES} from './vector-core.js?v=7931bd99c2';
 
 const PASTEBOARD = '#d9d6d1';
 const MIN_ZOOM = 0.02, MAX_ZOOM = 64;

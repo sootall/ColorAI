@@ -2,8 +2,8 @@
 // 修改尺寸時重新產生刀模並讓物件跟著所在的面搬移，以及「包裝」面板。
 // 刀模幾何全部來自 package-core.js 的 buildDieline。
 
-import {buildDieline, faceAt, mapToNewDieline, polygonBounds, centroid} from './package-core.js';
-import {toPx, fromPx, PACKAGE_PARAMS, PACKAGE_COMMON, PACKAGE_MARGIN, findTemplate, packageDefaults} from './vector-core.js';
+import {buildDieline, faceAt, mapToNewDieline, polygonBounds, centroid} from './package-core.js?v=7931bd99c2';
+import {toPx, fromPx, PACKAGE_PARAMS, PACKAGE_COMMON, PACKAGE_MARGIN, findTemplate, packageDefaults} from './vector-core.js?v=7931bd99c2';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const mm = v => toPx(v, 'mm');

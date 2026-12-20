@@ -1,11 +1,11 @@
 // 網頁（一頁式網站）：區塊上下相連、分頁、導覽列；以及網頁用的「工作區域」面板。
 // 區塊＝工作區域，排列規則（stackSections）在 vector-core.js，方便測試。
 
-import {stackSections, sectionMoves, artboardAt, uid, makePage} from './vector-core.js';
-import {SECTION_BLOCKS, sectionElements} from './vector-blocks.js';
-import {applySectionBlock, openSectionDialog, addElements} from './vector-layouts.js';
-import {esc, boxOf} from './vector-panels.js';
-import {bindDragList} from './vector-anim.js';
+import {stackSections, sectionMoves, artboardAt, uid, makePage} from './vector-core.js?v=7931bd99c2';
+import {SECTION_BLOCKS, sectionElements} from './vector-blocks.js?v=7931bd99c2';
+import {applySectionBlock, openSectionDialog, addElements} from './vector-layouts.js?v=7931bd99c2';
+import {esc, boxOf} from './vector-panels.js?v=7931bd99c2';
+import {bindDragList} from './vector-anim.js?v=7931bd99c2';
 
 export function createWeb(ed) {
   const {canvas} = ed;

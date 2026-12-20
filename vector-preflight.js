@@ -1,7 +1,7 @@
 // 印前檢查（純函式）：送印刷廠或包裝工廠前，找出常見的印刷問題。
 // 座標都是畫布 px（96dpi）；呼叫端負責把 Fabric 物件整理成 items。
 
-import {inkCoverage} from './vector-core.js';
+import {inkCoverage} from './vector-core.js?v=7931bd99c2';
 
 const MM = 96 / 25.4;
 const PT = 96 / 72;

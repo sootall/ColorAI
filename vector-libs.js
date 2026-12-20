@@ -66,7 +66,7 @@ export function ensureVectorCSS() {
   if (document.querySelector('link[data-vector-css]')) return;
   const link = document.createElement('link');
   link.rel = 'stylesheet';
-  link.href = new URL('./vector.css', import.meta.url).href;
+  link.href = new URL('./vector.css?v=7931bd99c2', import.meta.url).href;
   link.dataset.vectorCss = '';
   document.head.appendChild(link);
 }

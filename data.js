@@ -1,6 +1,6 @@
-import {catalogPalettes} from './catalog-palettes.js';
-import {featured,profileFor,recipeFor,roleNames,roleEnglish,shapeEnglish} from './character-identity.js';
-import {hsl,generate,rgb,toHsl} from './color.js';
+import {catalogPalettes} from './catalog-palettes.js?v=7931bd99c2';
+import {featured,profileFor,recipeFor,roleNames,roleEnglish,shapeEnglish} from './character-identity.js?v=7931bd99c2';
+import {hsl,generate,rgb,toHsl} from './color.js?v=7931bd99c2';
 export const nav=[['home','HOME','首頁'],['explore','EXPLORE','靈感探索'],['academy','ACADEMY','知識學院'],['lab','COLOR LAB','色彩實驗室'],['arcade','ARCADE','色彩遊樂場'],['commission','DESIGN STUDIO','設計師事務所'],['dex','COLORDEX','生物圖鑑'],['studio','MY STUDIO','我的工作室'],['space','3D SPACE','3D 室內規劃'],['vector','VECTOR','2D 向量排版']];
 export const palettes=[
 ['p1','草莓唱片行','STRAWBERRY VINYL',['#F6C9DC','#F34D93','#242424','#F9E15B','#F8F6F0'],'快樂','復古','時尚','分裂互補色'],

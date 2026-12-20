@@ -3,9 +3,9 @@
 
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.171.0/build/three.module.js';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.171.0/examples/jsm/controls/OrbitControls.js';
-import {foldTransforms, foldSchedule, applyMat4, to3D} from './package-core.js';
-import {toPx} from './vector-core.js';
-import {withExportMode, download} from './vector-export.js';
+import {foldTransforms, foldSchedule, applyMat4, to3D} from './package-core.js?v=7931bd99c2';
+import {toPx} from './vector-core.js?v=7931bd99c2';
+import {withExportMode, download} from './vector-export.js?v=7931bd99c2';
 
 const PAPER = {white: '#FFFFFF', kraft: '#C9A27A'};
 const BASE_SECONDS = 5;

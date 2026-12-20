@@ -1,7 +1,7 @@
-import {characters} from './data.js';
-import {state,save} from './state.js';
-import {furnitureCatalog,abilityScores,earnedAchievements} from './phase2.js';
-import {mascot,designPreview} from './art.js';
+import {characters} from './data.js?v=7931bd99c2';
+import {state,save} from './state.js?v=7931bd99c2';
+import {furnitureCatalog,abilityScores,earnedAchievements} from './phase2.js?v=7931bd99c2';
+import {mascot,designPreview} from './art.js?v=7931bd99c2';
 export const templateNames={poster:'海報',pack:'包裝',web:'網頁',card:'名片',cup:'飲料杯',social:'社群貼文',room:'室內空間',logo:'品牌 Logo'};
 export function extraTemplate(colors,type,ratios,title,revised){const [a,b,c=a]=colors;const content={card:`<div class="business-card"><b>✳ COLORVERSE</b><strong>COLOR<br>DESIGN CLUB.</strong><p>Independent creative studio<br>YOUR NAME / DESIGNER</p></div>`,cup:`<div class="drink-cup"><div class="cup-lid"></div><strong>GOOD<br>COLOR.</strong><span>✳</span><p>TAKE A COLOR BREAK.</p></div>`,social:`<small>COLORVERSE JOURNAL</small><strong class="social-title">A LITTLE<br>COLOR.<br>A BIG IDEA.</strong><div class="social-shape">✳</div><small>PLAY / LEARN / CREATE</small>`,room:`<div class="room-window"></div><div class="room-art">✳</div><div class="room-sofa"></div><div class="room-table"></div><div class="room-floor"></div>`,logo:`<div class="logo-study"><span>✳</span><strong>COLORVERSE</strong><p>DESIGN YOUR WORLD.</p></div>`}[type];return `<div class="design-preview ${type} ${revised?'revised':''}" style="--p1:${a};--p2:${b};--p3:${c}" aria-label="${templateNames[type]}配色即時預覽">${content}<div class="ratio-strip">${colors.map((x,i)=>`<i style="background:${x};flex:${ratios[i]||10}"></i>`).join('')}</div></div>`;}
 export function mountStudioExtras(root,toast){

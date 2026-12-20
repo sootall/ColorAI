@@ -1,6 +1,6 @@
-import {shuffle} from './phase2.js';
-import {hsl,hex,rgb,contrast,ink,analyze} from './color.js';
-import {designPreview} from './art.js';
+import {shuffle} from './phase2.js?v=7931bd99c2';
+import {hsl,hex,rgb,contrast,ink,analyze} from './color.js?v=7931bd99c2';
+import {designPreview} from './art.js?v=7931bd99c2';
 let cleanup=()=>{};
 export function stopGame(){cleanup();cleanup=()=>{};}
 export function renderGame(root,game,api){stopGame();let difficulty=1,round=0,points=0,correct=0,status='intro',paused=false,run='',timer=null,memoryRemaining=0,roundData={},explanations=[],answered=false;const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];const rounds=5;

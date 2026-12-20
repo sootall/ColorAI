@@ -1,9 +1,9 @@
 // 物件操作：複製貼上、再製、群組與隔離編輯、鎖定隱藏、變形、對齊均分、剪裁遮色片、
 // 路徑管理員（Paper.js）、智慧參考線、格點與尺規參考線。
 
-import {alignDeltas, distributeDeltas, unionBox, snapBox, snapToGrid, refPoint} from './vector-geom.js';
-import {toPx} from './vector-core.js';
-import {ensurePaper} from './vector-libs.js';
+import {alignDeltas, distributeDeltas, unionBox, snapBox, snapToGrid, refPoint} from './vector-geom.js?v=7931bd99c2';
+import {toPx} from './vector-core.js?v=7931bd99c2';
+import {ensurePaper} from './vector-libs.js?v=7931bd99c2';
 
 const PASTE_OFFSET = 10;
 

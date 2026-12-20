@@ -2,8 +2,8 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.171.0/build/three.m
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.171.0/examples/jsm/controls/OrbitControls.js';
 import {TransformControls} from 'https://cdn.jsdelivr.net/npm/three@0.171.0/examples/jsm/controls/TransformControls.js';
 import {GLTFLoader} from 'https://cdn.jsdelivr.net/npm/three@0.171.0/examples/jsm/loaders/GLTFLoader.js';
-import {furnitureModels, furnitureCategories} from './furniture-manifest.js';
-import {contrast} from './color.js';
+import {furnitureModels, furnitureCategories} from './furniture-manifest.js?v=7931bd99c2';
+import {contrast} from './color.js?v=7931bd99c2';
 import {
   CELL, STORAGE_KEY, KENNEY_SCALE, ROOM_LIMITS, WORKSPACE_LIMITS, PLAYER, ROLE_KEYS, ROLE_LABELS, OBJECT_ROLES,
   normalizeRoom, normalizeWorkspace, gridSize, cellKey, parseKey, cellCenter, worldToCell, rectCells, lineCells,
@@ -14,8 +14,8 @@ import {
   buildSolids, objectBox, structuralKind, cutsSolids, snapStructural, resolveObject, stepPlayer, spanBlocked, bodyHeight,
   stairsRamp, rampSample, isEmbedded, isTrapped, findStandSpot,
   COLUMN_SHAPES, COLUMN_DIAMETER, columnSize, makeColumn, wallPost,
-} from './space3d-core.js';
-import {buildColumn} from './space3d-columns.js';
+} from './space3d-core.js?v=7931bd99c2';
+import {buildColumn} from './space3d-columns.js?v=7931bd99c2';
 
 const HISTORY_LIMIT = 50;
 const SAVE_DELAY = 500;

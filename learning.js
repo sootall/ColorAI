@@ -1,5 +1,5 @@
-import {hsl,hex,contrast,ink,generate} from './color.js';
-import {designPreview} from './art.js';
+import {hsl,hex,contrast,ink,generate} from './color.js?v=7931bd99c2';
+import {designPreview} from './art.js?v=7931bd99c2';
 export function mountLessonExperiment(root,index){
  const box=document.createElement('div');box.className='lesson-special panel';root.querySelector('.quiz').before(box);const kind=index===2||index===3?'mix':index===8?'ratio':index===10?'illusion':index===12?'contrast':index===13?'space':index===4||index===5||index===1?'relation':'context';
  box.innerHTML=`<h3>本課互動實驗</h3><div id="special-controls"></div><div id="special-preview" style="margin-top:20px"></div><p id="special-note" class="note"></p>`;const $=s=>box.querySelector(s),controls=$('#special-controls'),preview=$('#special-preview');

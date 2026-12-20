@@ -3,10 +3,10 @@
 // ・沒有選取：只顯示「圖層」與「工作區域」（包裝為「包裝」尺寸面板）。
 // ・點圖示：只顯示該功能，其他全部隱藏；再點一次回到情境顯示。
 
-import {preflight, pxToPt} from './vector-preflight.js';
-import {usesCmyk} from './vector-core.js';
-import {esc, boxOf, isTextObj, hexOf, objectName} from './vector-panels.js';
-import {readability} from './vector-color.js';
+import {preflight, pxToPt} from './vector-preflight.js?v=7931bd99c2';
+import {usesCmyk} from './vector-core.js?v=7931bd99c2';
+import {esc, boxOf, isTextObj, hexOf, objectName} from './vector-panels.js?v=7931bd99c2';
+import {readability} from './vector-color.js?v=7931bd99c2';
 
 /** 圖示列項目；panels：點了要顯示的面板，action：直接執行的動作。 */
 export function dockItems(type) {

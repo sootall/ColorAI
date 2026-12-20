@@ -1,28 +1,28 @@
 // 2D 向量排版編輯器（仿 Illustrator 版面）：掛載、文件狀態、選單、快捷鍵、存檔。
 // 版面與 3D 頁一致：精簡頁首、上方工具列、左工具列＋中間畫布＋右側可收合面板。
 
-import {TYPE_HELP, typeHelpHTML} from './vector-help.js';
-import {STORE_KEY, LEGACY_KEY, HISTORY_LIMIT, createDocument, parseStore, buildStore, readProjectFile, stripGuides, typeName, UNIT_NAMES, formatLength, layoutArtboards} from './vector-core.js';
-import {ensureFabric, ensureVectorCSS} from './vector-libs.js';
-import {openStartScreen} from './vector-start.js';
-import {createView} from './vector-view.js';
-import {TOOLS, toolById, createTools, matchToolKey} from './vector-tools.js';
-import {createPathEdit} from './vector-pathedit.js';
-import {createObjects} from './vector-objects.js';
-import {createPackage, renderPackagePanel} from './vector-package.js';
-import {assignRoles} from './vector-color.js';
-import {installParagraphSpacing, watchFontLoading, loadDocumentFonts, FONTS, ensureFont, refreshTextMetrics, changeCase, convertText, nudgeSize} from './vector-text.js';
-import {esc, renderControl, renderProps, renderDoc, renderLayers, renderPages, renderSwatches, renderSuggestions, newSlide, hexOf, isTextObj, applyColorSet} from './vector-panels.js';
-import {renderAnimation, renderTransition, renderSlides, updateThumb, playAnimations, stopAnimations} from './vector-anim.js';
-import {openExportDialog, exportPPTX, exportProject, renderExportPanel, runExport, exportSlideshow, renderArtboard} from './vector-export.js';
-import {togglePlay, stopPlay} from './vector-play.js';
-import {renderDock, panelVisible} from './vector-dock.js';
-import {renderPreflight} from './vector-dock.js';
-import {renderLibrary} from './vector-kit.js';
-import {renderSamples} from './vector-sample-apply.js';
-import {loadImportedPalettes} from './vector-panels.js';
-import {createWeb, renderWebPages} from './vector-web.js';
-import {openAddDialog, applySlideLayout, makeButton} from './vector-layouts.js';
+import {TYPE_HELP, typeHelpHTML} from './vector-help.js?v=7931bd99c2';
+import {STORE_KEY, LEGACY_KEY, HISTORY_LIMIT, createDocument, parseStore, buildStore, readProjectFile, stripGuides, typeName, UNIT_NAMES, formatLength, layoutArtboards} from './vector-core.js?v=7931bd99c2';
+import {ensureFabric, ensureVectorCSS} from './vector-libs.js?v=7931bd99c2';
+import {openStartScreen} from './vector-start.js?v=7931bd99c2';
+import {createView} from './vector-view.js?v=7931bd99c2';
+import {TOOLS, toolById, createTools, matchToolKey} from './vector-tools.js?v=7931bd99c2';
+import {createPathEdit} from './vector-pathedit.js?v=7931bd99c2';
+import {createObjects} from './vector-objects.js?v=7931bd99c2';
+import {createPackage, renderPackagePanel} from './vector-package.js?v=7931bd99c2';
+import {assignRoles} from './vector-color.js?v=7931bd99c2';
+import {installParagraphSpacing, watchFontLoading, loadDocumentFonts, FONTS, ensureFont, refreshTextMetrics, changeCase, convertText, nudgeSize} from './vector-text.js?v=7931bd99c2';
+import {esc, renderControl, renderProps, renderDoc, renderLayers, renderPages, renderSwatches, renderSuggestions, newSlide, hexOf, isTextObj, applyColorSet} from './vector-panels.js?v=7931bd99c2';
+import {renderAnimation, renderTransition, renderSlides, updateThumb, playAnimations, stopAnimations} from './vector-anim.js?v=7931bd99c2';
+import {openExportDialog, exportPPTX, exportProject, renderExportPanel, runExport, exportSlideshow, renderArtboard} from './vector-export.js?v=7931bd99c2';
+import {togglePlay, stopPlay} from './vector-play.js?v=7931bd99c2';
+import {renderDock, panelVisible} from './vector-dock.js?v=7931bd99c2';
+import {renderPreflight} from './vector-dock.js?v=7931bd99c2';
+import {renderLibrary} from './vector-kit.js?v=7931bd99c2';
+import {renderSamples} from './vector-sample-apply.js?v=7931bd99c2';
+import {loadImportedPalettes} from './vector-panels.js?v=7931bd99c2';
+import {createWeb, renderWebPages} from './vector-web.js?v=7931bd99c2';
+import {openAddDialog, applySlideLayout, makeButton} from './vector-layouts.js?v=7931bd99c2';
 
 /** 序列化時要保留的自訂屬性。 */
 export const PROPS = ['paletteRole', 'animation', 'guide', 'excludeFromExport', 'customType', 'shapeParams', 'name', 'lockedByUser',
@@ -856,7 +856,7 @@ export async function mountVector(root, {getPaletteSources = () => [], getPalett
     if (!ed.pkg.dieline()) return;
     ed.ops.exitIsolation();
     try {
-      const mod = await import('./package-fold3d.js');
+      const mod = await import('./package-fold3d.js?v=7931bd99c2');
       mod.openFold3D(ed);
     } catch (err) {
       console.error(err);

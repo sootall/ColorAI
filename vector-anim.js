@@ -2,9 +2,9 @@
 // 以及投影片清單（縮圖、拖曳排序、轉場、演講者備註）。
 // 時間軸與效果數值來自 vector-core.js（animationTimeline、effectFrame），畫布預覽與網頁輸出一致。
 
-import {ANIM_EFFECTS, ANIM_TRIGGERS, TRANSITIONS, effectOf, normalizeAnimation, animationTimeline, effectFrame} from './vector-core.js';
-import {esc, objectName} from './vector-panels.js';
-import {renderArtboard} from './vector-export.js';
+import {ANIM_EFFECTS, ANIM_TRIGGERS, TRANSITIONS, effectOf, normalizeAnimation, animationTimeline, effectFrame} from './vector-core.js?v=7931bd99c2';
+import {esc, objectName} from './vector-panels.js?v=7931bd99c2';
+import {renderArtboard} from './vector-export.js?v=7931bd99c2';
 
 
 /** 目前頁面有動畫的物件，依順序排列。 */

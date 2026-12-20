@@ -1,10 +1,10 @@
 // 「範例」面板：列出目前類型的 10 個範例模板，一鍵套用成新文件。
 // 範例內容在 vector-samples.js（純資料）；這裡把計畫轉成文件、物件、動畫與連結。
 
-import {SAMPLES, sampleThumb, resolveSampleLink} from './vector-samples.js';
-import {createDocument, makePage, layoutArtboards, stackSections, uid, normalizeAnimation, normalizeLink, typeName} from './vector-core.js';
-import {addElements} from './vector-layouts.js';
-import {loadDocumentFonts} from './vector-text.js';
+import {SAMPLES, sampleThumb, resolveSampleLink} from './vector-samples.js?v=7931bd99c2';
+import {createDocument, makePage, layoutArtboards, stackSections, uid, normalizeAnimation, normalizeLink, typeName} from './vector-core.js?v=7931bd99c2';
+import {addElements} from './vector-layouts.js?v=7931bd99c2';
+import {loadDocumentFonts} from './vector-text.js?v=7931bd99c2';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const thumbs = new Map();

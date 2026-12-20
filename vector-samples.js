@@ -4,9 +4,9 @@
 // 元素座標以工作區域左上角為原點（px），都帶配色角色，套用任何色票都會整體換色。
 // 連結以符號表示：{section:i}、{page:i}、{slide:i}、{url, newTab}，套用時換成實際 id。
 
-import {buildDieline, centroid, polygonBounds} from './package-core.js';
-import {toPx, packageDefaults, PACKAGE_MARGIN} from './vector-core.js';
-import {assignRoles} from './vector-color.js';
+import {buildDieline, centroid, polygonBounds} from './package-core.js?v=7931bd99c2';
+import {toPx, packageDefaults, PACKAGE_MARGIN} from './vector-core.js?v=7931bd99c2';
+import {assignRoles} from './vector-color.js?v=7931bd99c2';
 
 // ---------------------------------------------------------------------------
 // 元素小工具

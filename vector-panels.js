@@ -1,11 +1,11 @@
 // 2D 編輯器的面板：控制列、內容、圖層、工作區域／投影片、色票、配色建議、動畫。
 
-import {toPx, formatLength, UNIT_NAMES, typeName, layoutArtboards, makePage, uid, hexToCmyk, cmykToHex, formatCmyk, usesCmyk, normalizeLink, inkCoverage, parsePaletteText} from './vector-core.js';
-import {toolById} from './vector-tools.js';
-import {contrast} from './color.js';
-import {refPoint} from './vector-geom.js';
-import {textPanelHTML, bindTextPanel} from './vector-text.js';
-import {collectColors, autoMap, recolor, styleBackup, restoreBackup, harmonies, closestPalettes, readability, suggestTextColors, assignRoles, betterOn} from './vector-color.js';
+import {toPx, formatLength, UNIT_NAMES, typeName, layoutArtboards, makePage, uid, hexToCmyk, cmykToHex, formatCmyk, usesCmyk, normalizeLink, inkCoverage, parsePaletteText} from './vector-core.js?v=7931bd99c2';
+import {toolById} from './vector-tools.js?v=7931bd99c2';
+import {contrast} from './color.js?v=7931bd99c2';
+import {refPoint} from './vector-geom.js?v=7931bd99c2';
+import {textPanelHTML, bindTextPanel} from './vector-text.js?v=7931bd99c2';
+import {collectColors, autoMap, recolor, styleBackup, restoreBackup, harmonies, closestPalettes, readability, suggestTextColors, assignRoles, betterOn} from './vector-color.js?v=7931bd99c2';
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 export const hexOf = v => (typeof v === 'string' && /^#[\da-f]{6}$/i.test(v) ? v.toUpperCase() : typeof v === 'string' && /^#[\da-f]{3}$/i.test(v) ? ('#' + v.slice(1).split('').map(c => c + c).join('')).toUpperCase() : null);

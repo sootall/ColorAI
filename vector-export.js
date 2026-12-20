@@ -1,10 +1,10 @@
 // 2D 編輯器的匯出：匯出對話框、向量 PDF、PNG／JPG、SVG、PPTX、網頁 ZIP、專案檔。
 
-import {pptTimingXML, insertTiming} from './ppt-anim-core.js';
-import {fromPx, dpiMultiplier, pxToInches, pptColor, projectFile, normalizeAnimation, animationTimeline, hexToCmyk, findTemplate, PACKAGE_PARAMS} from './vector-core.js';
-import {ensureJsPDF, ensureSvg2pdf, ensurePptx, ensureJSZip} from './vector-libs.js';
-import {esc, boxOf, isTextObj, leaves} from './vector-panels.js';
-import {buildSite, buildSlideshow, textTag, ROLE_VARS} from './web-export-core.js';
+import {pptTimingXML, insertTiming} from './ppt-anim-core.js?v=7931bd99c2';
+import {fromPx, dpiMultiplier, pxToInches, pptColor, projectFile, normalizeAnimation, animationTimeline, hexToCmyk, findTemplate, PACKAGE_PARAMS} from './vector-core.js?v=7931bd99c2';
+import {ensureJsPDF, ensureSvg2pdf, ensurePptx, ensureJSZip} from './vector-libs.js?v=7931bd99c2';
+import {esc, boxOf, isTextObj, leaves} from './vector-panels.js?v=7931bd99c2';
+import {buildSite, buildSlideshow, textTag, ROLE_VARS} from './web-export-core.js?v=7931bd99c2';
 
 export function download(name, data, mime) {
   const a = document.createElement('a');
@@ -798,7 +798,7 @@ export async function runExport(ed, id) {
     slideshow: () => exportSlideshow(ed),
     site: () => exportSite(ed),
     html: () => exportSite(ed, {single: true}),
-    kit: () => import('./vector-kit.js').then(m => m.exportKit(ed, 'page')),
+    kit: () => import('./vector-kit.js?v=7931bd99c2').then(m => m.exportKit(ed, 'page')),
     project: () => exportProject(ed),
   };
   try {

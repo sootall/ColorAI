@@ -1,7 +1,7 @@
 // 網頁與簡報 HTML 匯出的純函式：由「頁面／區塊／項目」資料產生檔案字串。
 // 不依賴 DOM 或 Fabric，可用 node:test 測試。Fabric 物件轉成項目（items）在 vector-export.js。
 
-import {animationCSS, animationKeyframes, animationTimeline, pageFile, sectionAnchor} from './vector-core.js';
+import {animationCSS, animationKeyframes, animationTimeline, pageFile, sectionAnchor} from './vector-core.js?v=7931bd99c2';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const r1 = n => Math.round(n * 10) / 10;

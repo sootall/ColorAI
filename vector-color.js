@@ -1,7 +1,7 @@
 // 配色：蒐集文件用色、一鍵重新上色的自動對應、配色關係、最接近的精選配色、文字可讀性建議。
 // 只依賴 color.js，可在 Node 測試。
 
-import {toHsl, hsl, hex, rgb, contrast, distance, oklab, clamp} from './color.js';
+import {toHsl, hsl, hex, rgb, contrast, distance, oklab, clamp} from './color.js?v=7931bd99c2';
 
 export const normHex = v => {
   if (typeof v !== 'string') return null;

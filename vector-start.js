@@ -1,7 +1,7 @@
 // 2D 頁「新增文件」起始畫面：選類型 → 選模板或自訂尺寸 → 建立。
 
-import {buildDieline, dielineSVG} from './package-core.js';
-import {DOC_TYPES, TEMPLATES, PACKAGE_COMMON, UNIT_NAMES, packageDefaults, defaultBleed, typeName, toPx, fromPx} from './vector-core.js';
+import {buildDieline, dielineSVG} from './package-core.js?v=7931bd99c2';
+import {DOC_TYPES, TEMPLATES, PACKAGE_COMMON, UNIT_NAMES, packageDefaults, defaultBleed, typeName, toPx, fromPx} from './vector-core.js?v=7931bd99c2';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const fmt = n => String(Math.round(n * 10) / 10);

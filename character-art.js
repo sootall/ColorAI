@@ -1,5 +1,5 @@
-import {profileFor,recipeFor,featured} from './character-identity.js';
-import {contrast} from './color.js';
+import {profileFor,recipeFor,featured} from './character-identity.js?v=7931bd99c2';
+import {contrast} from './color.js?v=7931bd99c2';
 const ink='#242424';
 const path=d=>`<path d="${d}"/>`;
 export const bodies=[
